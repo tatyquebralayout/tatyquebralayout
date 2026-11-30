@@ -21,7 +21,7 @@ Projetos de outras pessoas que eu copiei para estudar, testar ou trabalhar em ci
 | [Automação · Automation](#tema-automacao) `tema-automacao` | 7 |
 | [Ferramentas · Tools](#tema-ferramentas) `tema-ferramentas` | 7 |
 | [Programação em português · Programming in Portuguese](#tema-portugues) `tema-portugues` | 7 |
-| [Sem tema ainda · No theme yet](#sem-tema) | 166 |
+| [Sem tema ainda · No theme yet](#sem-tema) | 169 |
 
 <a id="status-original-arquivado"></a>
 
@@ -110,7 +110,7 @@ Dados abertos, mapas, geoprocessamento e visualização.
 - **[flor-de-aco-foundation](https://github.com/tatyquebralayout/flor-de-aco-foundation)** · original: [rafa-trindade/flor-de-aco-foundation](https://github.com/rafa-trindade/flor-de-aco-foundation) · Flor de Aço Foundation - Engenharia de dados para análises de violência contra a mulher no Brasil. Pipelines, tratamento e dados prontos… · `Python`
 - **[forecast-eval](https://github.com/tatyquebralayout/forecast-eval)** · original: [cmu-delphi/forecast-eval](https://github.com/cmu-delphi/forecast-eval) · delphi.cmu.edu/forecast-eval · `R` _(também em · also in [Futuros e previsão](#tema-futuros))_
 - **[geojson.io](https://github.com/tatyquebralayout/geojson.io)** · original: [mapbox/geojson.io](https://github.com/mapbox/geojson.io) · A quick, simple tool for creating, viewing, and sharing spatial data · `TypeScript`
-- **[grafana](https://github.com/tatyquebralayout/grafana)** · original: [grafana/grafana](https://github.com/grafana/grafana) · The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like… · `TypeScript`
+- **[grafana](https://github.com/tatyquebralayout/grafana)** · original: [grafana/grafana](https://github.com/grafana/grafana) · The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like… · `Go`
 - **[historical-basemaps](https://github.com/tatyquebralayout/historical-basemaps)** · original: [aourednik/historical-basemaps](https://github.com/aourednik/historical-basemaps) · Collection of georeferenced boundaries of world countries and cultural regions for use in mapping historical data on global or continental… · `JavaScript`
 - **[innovation_sweet_spots](https://github.com/tatyquebralayout/innovation_sweet_spots)** · original: [nestauk/innovation_sweet_spots](https://github.com/nestauk/innovation_sweet_spots) · Data-driven horizon scanning for emerging tech and innovations · `Jupyter Notebook` _(também em · also in [Futuros e previsão](#tema-futuros))_
 - **[kerykeion](https://github.com/tatyquebralayout/kerykeion)** · original: [g-battaglia/kerykeion](https://github.com/g-battaglia/kerykeion) · Data-Driven Astrology 💫 Kerykeion is a Python library for astrology. It generates SVG charts and extracts detailed structured data for… · `Python`
@@ -356,7 +356,7 @@ Materiais e projetos de programação escritos em português.
 
 <a id="sem-tema"></a>
 
-## Sem tema ainda · No theme yet (166)
+## Sem tema ainda · No theme yet (169)
 
 Forks que ainda não ganharam tag de tema.
 
@@ -484,7 +484,9 @@ Forks que ainda não ganharam tag de tema.
 - **[osm-countries-geojson](https://github.com/tatyquebralayout/osm-countries-geojson)** · original: [Zaczero/osm-countries-geojson](https://github.com/Zaczero/osm-countries-geojson) · 🗺️ OpenStreetMap Countries GeoJSON — updated daily! · `Python`
 - **[osmose-backend](https://github.com/tatyquebralayout/osmose-backend)** · original: [osmose-qa/osmose-backend](https://github.com/osmose-qa/osmose-backend) · Part of osmose that runs the analysis, and send the results to the frontend. · `Python`
 - **[owmeta](https://github.com/tatyquebralayout/owmeta)** · original: [openworm/owmeta](https://github.com/openworm/owmeta) · Unified, simple data access python library for data & facts about C. elegans anatomy · `Python`
+- **[p5.brush](https://github.com/tatyquebralayout/p5.brush)** · original: [acamposuribe/p5.brush](https://github.com/acamposuribe/p5.brush) · Unlock custom brushes, natural fill effects and intuitive hatching in p5.js · `JavaScript`
 - **[p5.js](https://github.com/tatyquebralayout/p5.js)** · original: [processing/p5.js](https://github.com/processing/p5.js) · p5.js is a client-side JS platform that empowers artists, designers, students, and anyone to learn to code and express themselves… · `JavaScript`
+- **[paper.js](https://github.com/tatyquebralayout/paper.js)** · original: [paperjs/paper.js](https://github.com/paperjs/paper.js) · The Swiss Army Knife of Vector Graphics Scripting – Scriptographer ported to JavaScript and the browser, using HTML5 Canvas. Created by… · `JavaScript`
 - **[participatory-budgeting](https://github.com/tatyquebralayout/participatory-budgeting)** · original: [openbudgets/participatory-budgeting](https://github.com/openbudgets/participatory-budgeting) · OpenBudgets Participatory Budgeting · `Ruby`
 - **[PDC-open-data-repository](https://github.com/tatyquebralayout/PDC-open-data-repository)** · original: [Public-Design-Collective/PDC-open-data-repository](https://github.com/Public-Design-Collective/PDC-open-data-repository) · A multi-level open data repository mapping public-sector design and innovation practices across Latin America.
 - **[pleiades-geojson](https://github.com/tatyquebralayout/pleiades-geojson)** · original: [ryanfb/pleiades-geojson](https://github.com/ryanfb/pleiades-geojson) · Scripts and data for GeoJSON from Pleiades CSV data dumps · `Ruby`
@@ -498,6 +500,7 @@ Forks que ainda não ganharam tag de tema.
 - **[rea](https://github.com/tatyquebralayout/rea)** · original: [morluto/rea](https://github.com/morluto/rea) · Reverse engineer anything with agents, from app behavior down to native binaries. · `TypeScript`
 - **[ribge](https://github.com/tatyquebralayout/ribge)** · original: [tbrugz/ribge](https://github.com/tbrugz/ribge) · R package for (down)loading data from IBGE (Instituto Brasileiro de Geografia e Estatística) · `R`
 - **[Ro-dou](https://github.com/tatyquebralayout/Ro-dou)** · original: [gestaogovbr/Ro-dou](https://github.com/gestaogovbr/Ro-dou) · Gerador de DAGs no Apache Airflow para fazer clipping do Diário Oficial da União. · `Python`
+- **[rough](https://github.com/tatyquebralayout/rough)** · original: [rough-stuff/rough](https://github.com/rough-stuff/rough) · Create graphics with a hand-drawn, sketchy, appearance · `HTML`
 - **[S-2tuple-fuzzy-delphi](https://github.com/tatyquebralayout/S-2tuple-fuzzy-delphi)** · original: [ari-dasci/S-2tuple-fuzzy-delphi](https://github.com/ari-dasci/S-2tuple-fuzzy-delphi) · Source code supporting the 2-Tuple Linguistic Fuzzy Delphi method · `PHP`
 - **[SadTalker](https://github.com/tatyquebralayout/SadTalker)** · original: [OpenTalker/SadTalker](https://github.com/OpenTalker/SadTalker) · \[CVPR 2023\] SadTalker：Learning Realistic 3D Motion Coefficients for Stylized Audio-Driven Single Image Talking Face Animation · `Python`
 - **[schema](https://github.com/tatyquebralayout/schema)** · original: [data-govt-nz/schema](https://github.com/data-govt-nz/schema) · The data.json metadata schema used to harvest datasets from agencies on data.govt.nz (inc. NodeJS conversion tool) · `JavaScript`
